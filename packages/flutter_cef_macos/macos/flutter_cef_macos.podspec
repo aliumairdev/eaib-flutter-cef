@@ -14,9 +14,9 @@ Texture so it composites, transforms, and clips like any widget and keeps
 rendering when off-screen. macOS only.
                        DESC
   s.homepage         = 'https://github.com/FlutterFlow/flutter_cef'
-  s.license          = { :file => '../LICENSE' }
+  s.license          = { file: '../LICENSE' }
   s.author           = { 'flutter_cef contributors' => '' }
-  s.source           = { :path => '.' }
+  s.source           = { path: '.' }
   s.source_files     = 'Classes/**/*'
   s.dependency 'FlutterMacOS'
 
@@ -25,7 +25,7 @@ rendering when off-screen. macOS only.
   s.platform = :osx, '12.0'
   s.pod_target_xcconfig = { 'DEFINES_MODULE' => 'YES' }
   s.swift_version = '5.0'
-  s.resource_bundles = {'flutter_cef_privacy' => ['Resources/PrivacyInfo.xcprivacy']}
+  s.resource_bundles = { 'flutter_cef_privacy' => [ 'Resources/PrivacyInfo.xcprivacy' ] }
 
   # Fetch the prebuilt cef_host.app keyed by the content hash of native/cef_host at `pod install`
   # (a GitHub Release on the plugin repo; SHA-256 + Developer-ID-verified) into
@@ -50,10 +50,10 @@ rendering when off-screen. macOS only.
   # FLUTTER_CEF_HOST / a make-built host — unless FLUTTER_CEF_REQUIRE_PREBUILT is set, which fails
   # the build rather than ship an app with no (or a mismatched) cef_host.
   s.script_phase = {
-    :name => 'Embed cef_host.app',
-    :execution_position => :after_compile,
-    :shell_path => '/bin/bash',
-    :script => <<-SCRIPT
+    name: 'Embed cef_host.app',
+    execution_position: :after_compile,
+    shell_path: '/bin/bash',
+    script: <<-SCRIPT
 set -e
 NATIVE="${PODS_TARGET_SRCROOT}/../native"
 PREBUILT="${NATIVE}/cef_host/prebuilt/cef_host.app"
