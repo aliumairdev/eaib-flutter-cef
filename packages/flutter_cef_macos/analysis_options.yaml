@@ -7,6 +7,9 @@ analyzer:
     # swap to a hosted constraint — see the publish note in the root pubspec — so
     # this only silences `flutter analyze`.
     invalid_dependency: ignore
+  exclude:
+    - build/**
+    - macos/**
 
 # Additional information about this file can be found at
 # https://dart.dev/guides/language/analysis-options

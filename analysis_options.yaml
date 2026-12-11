@@ -8,6 +8,8 @@ analyzer:
     # `pub publish` still enforces the swap to hosted constraints — see the
     # publish note in pubspec.yaml — so this only silences `flutter analyze`.
     invalid_dependency: ignore
+  exclude:
+    - build/**
 
 # Additional information about this file can be found at
 # https://dart.dev/guides/language/analysis-options
